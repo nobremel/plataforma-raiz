@@ -1,0 +1,264 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================
+   FONTE MANUSCRITA MUNDO RAIZ
+   ============================ */
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+
+/* ============================
+   ESTILO GLOBAL UNIFORME
+   ============================ */
+html, body {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 22px; /* tamanho pedido */
+  color: #fcd9b6;
+  line-height: 1.55;
+}
+
+/* ============================
+   TÍTULOS PROPORCIONAIS
+   ============================ */
+h1 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #fcd9b6;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #fcd9b6;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #fcd9b6;
+}
+
+h4, h5, h6 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fcd9b6;
+}
+
+/* ============================
+   UNIFORMIDADE DE TEXTO
+   ============================ */
+main, section, article, div, p, span {
+  font-family: 'Patrick Hand', cursive;
+  color: #fcd9b6;
+}
+
+/* ============================
+   NÃO ALTERAR O MENU SUPERIOR
+   ============================ */
+header, header * {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* ============================
+   Fundo de cortiça
+   ============================ */
+.raiz-fundo {
+  background-image: url('/cortica.png');
+  background-size: cover;
+  background-repeat: repeat;
+}
+
+/* ============================
+   Cartão de madeira
+   ============================ */
+.raiz-placa {
+  background-image: url('/madeira.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* ============================
+   Texto verde Mundo Raíz
+   ============================ */
+.text-raiz {
+  color: #fcd9b6;
+}
+
+/* ============================
+   Navegação do Currículo
+   ============================ */
+.nav-curriculo {
+  display: flex;
+  gap: 16px;
+  padding: 10px 20px;
+  background-image: url('/madeira.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-bottom: 2px solid rgba(0,0,0,0.3);
+}
+
+.nav-item {
+  color: #d6f5d6;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px #000;
+}
+
+.nav-item:hover {
+  color: #ffffff;
+}
+
+.nav-item.ativo {
+  border-bottom: 2px solid #ffffff;
+}
+
+.nav-icon {
+  margin-right: 6px;
+}
+
+/* ============================
+   Menu Superior (mantido intacto)
+   ============================ */
+.menu-superior {
+  display: flex;
+  gap: 20px;
+  padding: 14px 24px;
+  background-image: url('/madeira.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-bottom: 3px solid rgba(0,0,0,0.4);
+}
+
+.menu-item {
+  color: #d6f5d6;
+  font-weight: 600;
+  text-shadow: 1px 1px 2px #000;
+}
+
+.menu-item:hover {
+  color: #ffffff;
+}
+
+.menu-item.ativo {
+  border-bottom: 2px solid #ffffff;
+}
+
+/* ============================
+   BOTÃO UNIVERSAL MUNDO RAIZ
+   ============================ */
+.btn {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 22px;
+  padding: 12px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+  text-shadow: 1px 1px 2px #000;
+  color: #fcd9b6;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn-madeira {
+  background-image: url('/madeira.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: 2px solid rgba(0,0,0,0.4);
+}
+.btn-madeira:hover {
+  filter: brightness(1.15);
+}
+.btn-madeira:active {
+  filter: brightness(0.9);
+}
+.btn-cortica {
+  background-image: url('/cortica.png');
+  background-size: cover;
+  background-repeat: repeat;
+  border: 2px solid rgba(0,0,0,0.3);
+}
+.btn-cortica:hover {
+  filter: brightness(1.1);
+}
+.btn-cortica:active {
+  filter: brightness(0.9);
+}
+.btn-papel {
+  background-color: #f5e6c8;
+  background-image: url('/papel-textura.png'); /* opcional */
+  background-size: cover;
+  border: 2px dashed rgba(0,0,0,0.4);
+  color: #5a3e2b;
+  text-shadow: 1px 1px 1px rgba(255,255,255,0.5);
+}
+.btn-papel:hover {
+  filter: brightness(1.1);
+}
+.btn-papel:active {
+  filter: brightness(0.9);
+}
+
+/* ============================
+   LINKS RITUALIZADOS MUNDO RAIZ
+   ============================ */
+
+.link {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 22px;
+  color: #fcd9b6;
+  text-decoration: none; /* sem sublinhado */
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.link:hover {
+  color: #ffffff; /* brilho suave */
+  transform: scale(1.03);
+}
+
+.link:active {
+  transform: scale(0.97);
+}
+
+.raiz-link {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 22px;
+  color: #fcd9b6;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.raiz-link:hover {
+  color: #ffffff;
+  transform: scale(1.03);
+}
+
+.raiz-link:active {
+  transform: scale(0.97);
+}
+
+/* ============================
+   LINKS DO CURRÍCULO RITUALIZADOS
+   ============================ */
+
+.curriculo-link {
+  font-family: 'Patrick Hand', cursive;
+  font-size: 22px;
+  color: #fcd9b6;
+  text-decoration: none; /* sem sublinhado */
+  transition: color 0.2s ease, transform 0.15s ease;
+  text-shadow: 1px 1px 2px #000; /* coerente com o tema */
+}
+
+.curriculo-link:hover {
+  color: #ffffff;
+  transform: scale(1.03);
+}
+
+.curriculo-link:active {
+  transform: scale(0.97);
+}

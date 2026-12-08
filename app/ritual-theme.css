@@ -1,0 +1,1024 @@
+/* -----------------------------------------------------------
+   🌿 Ritual Theme — versão final
+   Compatível com Currículo Mundo Raiz
+----------------------------------------------------------- */
+
+/* Variáveis base */
+:root {
+  --flores-accent: #e14fa1;
+  --transicao-ritual: 0.35s ease;
+  --ritual-radius: 14px;
+}
+
+/* -----------------------------------------------------------
+   🌱 Estrutura geral da página
+----------------------------------------------------------- */
+
+.curriculo-pagina {
+  position: relative;
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Título principal */
+.curriculo-titulo {
+  font-size: 2.4rem;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* -----------------------------------------------------------
+   🌿 Menu Ritual
+----------------------------------------------------------- */
+
+.menu-ritual {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.menu-ritual a {
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #444;
+  transition: color var(--transicao-ritual), transform var(--transicao-ritual);
+}
+
+.menu-ritual a:hover {
+  color: var(--flores-accent);
+  transform: scale(1.12);
+}
+
+/* -----------------------------------------------------------
+   🌱 Secções Ritualizadas
+----------------------------------------------------------- */
+
+.ritual-section {
+  margin-bottom: 60px;
+  padding: 20px;
+  border-radius: var(--ritual-radius);
+  transition: box-shadow var(--transicao-ritual), background var(--transicao-ritual);
+}
+
+/* Sopro ritual */
+.ritual-section:hover {
+  box-shadow: 0 0 22px rgba(225, 79, 161, 0.18);
+}
+
+/* Presença ritual */
+.ritual-section:hover {
+  background: rgba(225, 79, 161, 0.06);
+}
+
+/* Fio ritual entre secções */
+.ritual-section {
+  position: relative;
+}
+
+.ritual-section::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: rgba(225, 79, 161, 0.25);
+  transform: translateX(-50%);
+  border-radius: 2px;
+  opacity: 0;
+  transition: opacity var(--transicao-ritual), height var(--transicao-ritual);
+}
+
+.ritual-section:hover::before {
+  opacity: 1;
+  height: 28px;
+}
+
+/* Título da secção */
+.ritual-section-titulo {
+  font-size: 1.9rem;
+  margin-bottom: 10px;
+  color: #222;
+  transition: text-shadow var(--transicao-ritual);
+}
+
+/* Brilho ritual */
+.ritual-section-titulo:hover {
+  text-shadow: 0 0 12px rgba(225, 79, 161, 0.45);
+}
+
+/* Subtítulo / descrição */
+.ritual-section-descricao {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #555;
+  transition: opacity var(--transicao-ritual);
+}
+
+/* Respiração ritual */
+.ritual-section-descricao:hover {
+  opacity: 0.75;
+}
+
+/* -----------------------------------------------------------
+   🌸 Ícones Ritualizados
+----------------------------------------------------------- */
+
+.sec-icone {
+  font-size: 2.2rem;
+  transition: transform var(--transicao-ritual), filter var(--transicao-ritual);
+}
+
+/* Pulso ritual */
+.ritual-section:hover .sec-icone {
+  transform: scale(1.18);
+  filter: drop-shadow(0 0 10px rgba(225, 79, 161, 0.35));
+}
+
+/* -----------------------------------------------------------
+   🍃 Cartões Ritualizados
+----------------------------------------------------------- */
+
+.ritual-blocos {
+  display: grid;
+  gap: 20px;
+}
+
+.ritual-bloco {
+  padding: 18px;
+  border-radius: var(--ritual-radius);
+  background: #fff;
+  border: 1px solid #eee;
+  transition: box-shadow var(--transicao-ritual), transform var(--transicao-ritual);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Halo ritual */
+.ritual-bloco::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--ritual-radius);
+  background: radial-gradient(
+    circle at top left,
+    rgba(225, 79, 161, 0.12),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity var(--transicao-ritual);
+}
+
+.ritual-bloco:hover::after {
+  opacity: 1;
+}
+
+/* Voz ritual (eco ao clicar) */
+.ritual-bloco:active {
+  transform: scale(0.985);
+  box-shadow: 0 0 18px rgba(225, 79, 161, 0.22);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+/* -----------------------------------------------------------
+   ❤️ Coração Ritual (topo da página)
+----------------------------------------------------------- */
+
+.curriculo-pagina::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  background: var(--flores-accent);
+  border-radius: 50%;
+  transform: translateX(-50%) scale(1);
+  opacity: 0.55;
+  animation: batimento 3.2s ease-in-out infinite;
+}
+
+@keyframes batimento {
+  0% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translateX(-50%) scale(1.22);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.55;
+  }
+}
+
+/* -----------------------------------------------------------
+   🌾 Textura Ritual (identidade profunda)
+----------------------------------------------------------- */
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.015) 0px,
+    rgba(0, 0, 0, 0.015) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  opacity: 0.6;
+  mix-blend-mode: multiply;
+}
+/* -----------------------------------------------------------
+   📱 Versão Mobile — Ritual Theme
+----------------------------------------------------------- */
+
+@media (max-width: 768px) {
+
+  /* Layout geral */
+  .curriculo-pagina {
+    padding: 20px 14px;
+  }
+
+  .curriculo-titulo {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 28px;
+    padding: 0 10px;
+  }
+
+  /* Menu Ritual — versão mobile */
+  .menu-ritual {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+
+  .menu-ritual a {
+    font-size: 1.05rem;
+    padding: 6px 10px;
+    border-radius: 10px;
+    background: rgba(225, 79, 161, 0.08);
+  }
+
+  .menu-ritual a:hover {
+    transform: scale(1.06);
+  }
+
+  /* Secções */
+  .ritual-section {
+    padding: 16px;
+    margin-bottom: 48px;
+  }
+
+  .ritual-section-titulo {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+  }
+
+  .ritual-section-descricao {
+    font-size: 1rem;
+    margin-bottom: 16px;
+  }
+
+  /* Ícones */
+  .sec-icone {
+    font-size: 1.8rem;
+  }
+
+  /* Cartões */
+  .ritual-blocos {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .ritual-bloco {
+    padding: 16px;
+  }
+
+  .ritual-section-subtitulo {
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+  }
+
+  /* Coração ritual — ajustar posição no mobile */
+  .curriculo-pagina::before {
+    top: -6px;
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* -----------------------------------------------------------
+   🌙 MODO NOITE — Ritual Theme
+----------------------------------------------------------- */
+
+.modo-noite {
+  background: #0f0f0f;
+  color: #eaeaea;
+}
+
+/* Textura ritual adaptada ao modo noite */
+.modo-noite::after {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.03) 0px,
+    rgba(255, 255, 255, 0.03) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  opacity: 0.4;
+  mix-blend-mode: overlay;
+}
+
+/* Título principal */
+.modo-noite .curriculo-titulo {
+  color: #f5f5f5;
+}
+
+/* Menu Ritual */
+.modo-noite .menu-ritual a {
+  color: #eaeaea;
+  background: rgba(225, 79, 161, 0.15);
+}
+
+.modo-noite .menu-ritual a:hover {
+  color: #fff;
+}
+
+/* Secções */
+.modo-noite .ritual-section {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modo-noite .ritual-section-titulo {
+  color: #fff;
+}
+
+.modo-noite .ritual-section-descricao {
+  color: #ccc;
+}
+
+/* Sopro ritual */
+.modo-noite .ritual-section:hover {
+  box-shadow: 0 0 22px rgba(225, 79, 161, 0.35);
+  background: rgba(225, 79, 161, 0.12);
+}
+
+/* Fio ritual */
+.modo-noite .ritual-section::before {
+  background: rgba(225, 79, 161, 0.45);
+}
+
+/* Ícones */
+.modo-noite .sec-icone {
+  filter: drop-shadow(0 0 6px rgba(225, 79, 161, 0.45));
+}
+
+/* Cartões */
+.modo-noite .ritual-bloco {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #eaeaea;
+}
+
+/* Halo ritual */
+.modo-noite .ritual-bloco::after {
+  background: radial-gradient(
+    circle at top left,
+    rgba(225, 79, 161, 0.22),
+    transparent 70%
+  );
+}
+
+/* Voz ritual */
+.modo-noite .ritual-bloco:active {
+  box-shadow: 0 0 22px rgba(225, 79, 161, 0.45);
+}
+
+/* Coração ritual */
+.modo-noite .curriculo-pagina::before {
+  background: rgba(225, 79, 161, 0.9);
+  opacity: 0.85;
+}
+
+/* Mobile — modo noite */
+@media (max-width: 768px) {
+  .modo-noite .menu-ritual a {
+    background: rgba(225, 79, 161, 0.22);
+  }
+
+  .modo-noite .ritual-section {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .modo-noite .ritual-bloco {
+    background: rgba(255, 255, 255, 0.08);
+  }
+}
+/* Botão de tema ritual */
+.botao-tema-ritual {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: rgba(225, 79, 161, 0.18);
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background var(--transicao-ritual), transform var(--transicao-ritual);
+  z-index: 9999;
+}
+
+.botao-tema-ritual:hover {
+  background: rgba(225, 79, 161, 0.28);
+  transform: scale(1.06);
+}
+
+.modo-noite .botao-tema-ritual {
+  background: rgba(225, 79, 161, 0.35);
+  color: #fff;
+}
+/* -----------------------------------------------------------
+   🌅 MODO CREPÚSCULO — Ritual Theme
+----------------------------------------------------------- */
+
+.modo-crepusculo {
+  background: #f4e9d8; /* tom quente de crepúsculo */
+  color: #2b2b2b;
+}
+
+/* Textura ritual adaptada ao crepúsculo */
+.modo-crepusculo::after {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(0, 0, 0, 0.04) 0px,
+    rgba(0, 0, 0, 0.04) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  opacity: 0.35;
+  mix-blend-mode: multiply;
+}
+
+/* Título principal */
+.modo-crepusculo .curriculo-titulo {
+  color: #3a2f2f;
+}
+
+/* Menu Ritual */
+.modo-crepusculo .menu-ritual a {
+  color: #3a2f2f;
+  background: rgba(225, 79, 161, 0.12);
+}
+
+.modo-crepusculo .menu-ritual a:hover {
+  color: #000;
+}
+
+/* Secções */
+.modo-crepusculo .ritual-section {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.modo-crepusculo .ritual-section-titulo {
+  color: #3a2f2f;
+}
+
+.modo-crepusculo .ritual-section-descricao {
+  color: #4a3f3f;
+}
+
+/* Sopro ritual */
+.modo-crepusculo .ritual-section:hover {
+  box-shadow: 0 0 22px rgba(225, 79, 161, 0.25);
+  background: rgba(225, 79, 161, 0.10);
+}
+
+/* Fio ritual */
+.modo-crepusculo .ritual-section::before {
+  background: rgba(225, 79, 161, 0.35);
+}
+
+/* Ícones */
+.modo-crepusculo .sec-icone {
+  filter: drop-shadow(0 0 6px rgba(225, 79, 161, 0.35));
+}
+
+/* Cartões */
+.modo-crepusculo .ritual-bloco {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  color: #2b2b2b;
+}
+
+/* Halo ritual */
+.modo-crepusculo .ritual-bloco::after {
+  background: radial-gradient(
+    circle at top left,
+    rgba(225, 79, 161, 0.18),
+    transparent 70%
+  );
+}
+
+/* Voz ritual */
+.modo-crepusculo .ritual-bloco:active {
+  box-shadow: 0 0 22px rgba(225, 79, 161, 0.35);
+}
+
+/* Coração ritual */
+.modo-crepusculo .curriculo-pagina::before {
+  background: rgba(225, 79, 161, 0.75);
+  opacity: 0.75;
+}
+
+/* Mobile — modo crepúsculo */
+@media (max-width: 768px) {
+  .modo-crepusculo .menu-ritual a {
+    background: rgba(225, 79, 161, 0.18);
+  }
+
+  .modo-crepusculo .ritual-section {
+    background: rgba(255, 255, 255, 0.65);
+  }
+
+  .modo-crepusculo .ritual-bloco {
+    background: rgba(255, 255, 255, 0.85);
+  }
+}
+/* -----------------------------------------------------------
+   🌳 MODO RAIZ — Ritual Theme
+----------------------------------------------------------- */
+
+.modo-raiz {
+  background: #e7dcc5; /* tom terra suave */
+  color: #3b2f25;
+}
+
+/* Textura ritual adaptada ao modo raiz */
+.modo-raiz::after {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(80, 60, 40, 0.06) 0px,
+    rgba(80, 60, 40, 0.06) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+}
+
+/* Título principal */
+.modo-raiz .curriculo-titulo {
+  color: #3b2f25;
+}
+
+/* Menu Ritual */
+.modo-raiz .menu-ritual a {
+  color: #3b2f25;
+  background: rgba(139, 94, 60, 0.18);
+}
+
+.modo-raiz .menu-ritual a:hover {
+  background: rgba(139, 94, 60, 0.28);
+  color: #000;
+}
+
+/* Secções */
+.modo-raiz .ritual-section {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(80, 60, 40, 0.18);
+}
+
+.modo-raiz .ritual-section-titulo {
+  color: #3b2f25;
+}
+
+.modo-raiz .ritual-section-descricao {
+  color: #4a3f35;
+}
+
+/* Sopro ritual */
+.modo-raiz .ritual-section:hover {
+  box-shadow: 0 0 22px rgba(139, 94, 60, 0.35);
+  background: rgba(139, 94, 60, 0.12);
+}
+
+/* Fio ritual */
+.modo-raiz .ritual-section::before {
+  background: rgba(139, 94, 60, 0.45);
+}
+
+/* Ícones */
+.modo-raiz .sec-icone {
+  filter: drop-shadow(0 0 6px rgba(139, 94, 60, 0.45));
+}
+
+/* Cartões */
+.modo-raiz .ritual-bloco {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(80, 60, 40, 0.22);
+  color: #3b2f25;
+}
+
+/* Halo ritual */
+.modo-raiz .ritual-bloco::after {
+  background: radial-gradient(
+    circle at top left,
+    rgba(139, 94, 60, 0.22),
+    transparent 70%
+  );
+}
+
+/* Voz ritual */
+.modo-raiz .ritual-bloco:active {
+  box-shadow: 0 0 22px rgba(139, 94, 60, 0.45);
+}
+
+/* Coração ritual */
+.modo-raiz .curriculo-pagina::before {
+  background: rgba(139, 94, 60, 0.85);
+  opacity: 0.85;
+}
+
+/* Mobile — modo raiz */
+@media (max-width: 768px) {
+  .modo-raiz .menu-ritual a {
+    background: rgba(139, 94, 60, 0.28);
+  }
+
+  .modo-raiz .ritual-section {
+    background: rgba(255, 255, 255, 0.75);
+  }
+
+  .modo-raiz .ritual-bloco {
+    background: rgba(255, 255, 255, 0.85);
+  }
+}
+/* -----------------------------------------------------------
+   🌸 MODO FLOR — Ritual Theme
+----------------------------------------------------------- */
+
+.modo-flor {
+  background: #fde7f4; /* rosa suave */
+  color: #4a2a3b;
+}
+
+/* Textura ritual adaptada ao modo flor */
+.modo-flor::after {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(255, 120, 180, 0.06) 0px,
+    rgba(255, 120, 180, 0.06) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+}
+
+/* Título principal */
+.modo-flor .curriculo-titulo {
+  color: #4a2a3b;
+  text-shadow: 0 0 12px rgba(255, 120, 180, 0.35);
+}
+
+/* Menu Ritual */
+.modo-flor .menu-ritual a {
+  color: #4a2a3b;
+  background: rgba(255, 120, 180, 0.22);
+}
+
+.modo-flor .menu-ritual a:hover {
+  background: rgba(255, 120, 180, 0.32);
+  color: #000;
+}
+
+/* Secções */
+.modo-flor .ritual-section {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 120, 180, 0.25);
+}
+
+.modo-flor .ritual-section-titulo {
+  color: #4a2a3b;
+}
+
+.modo-flor .ritual-section-descricao {
+  color: #5a3a4a;
+}
+
+/* Sopro ritual */
+.modo-flor .ritual-section:hover {
+  box-shadow: 0 0 22px rgba(255, 120, 180, 0.45);
+  background: rgba(255, 120, 180, 0.12);
+}
+
+/* Fio ritual */
+.modo-flor .ritual-section::before {
+  background: rgba(255, 120, 180, 0.55);
+}
+
+/* Ícones */
+.modo-flor .sec-icone {
+  filter: drop-shadow(0 0 8px rgba(255, 120, 180, 0.55));
+}
+
+/* Cartões */
+.modo-flor .ritual-bloco {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(255, 120, 180, 0.28);
+  color: #4a2a3b;
+}
+
+/* Halo ritual */
+.modo-flor .ritual-bloco::after {
+  background: radial-gradient(
+    circle at top left,
+    rgba(255, 120, 180, 0.28),
+    transparent 70%
+  );
+}
+
+/* Voz ritual */
+.modo-flor .ritual-bloco:active {
+  box-shadow: 0 0 22px rgba(255, 120, 180, 0.55);
+}
+
+/* Coração ritual */
+.modo-flor .curriculo-pagina::before {
+  background: rgba(255, 120, 180, 0.95);
+  opacity: 0.95;
+}
+
+/* Mobile — modo flor */
+@media (max-width: 768px) {
+  .modo-flor .menu-ritual a {
+    background: rgba(255, 120, 180, 0.32);
+  }
+
+  .modo-flor .ritual-section {
+    background: rgba(255, 255, 255, 0.75);
+  }
+
+  .modo-flor .ritual-bloco {
+    background: rgba(255, 255, 255, 0.85);
+  }
+}
+/* -----------------------------------------------------------
+   🍎 MODO FRUTO — Ritual Theme
+----------------------------------------------------------- */
+
+.modo-fruto {
+  background: #fff7e1; /* dourado suave */
+  color: #4a3a1a;
+}
+
+/* Textura ritual adaptada ao modo fruto */
+.modo-fruto::after {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(255, 200, 80, 0.06) 0px,
+    rgba(255, 200, 80, 0.06) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+}
+
+/* Título principal */
+.modo-fruto .curriculo-titulo {
+  color: #4a3a1a;
+  text-shadow: 0 0 12px rgba(255, 200, 80, 0.35);
+}
+
+/* Menu Ritual */
+.modo-fruto .menu-ritual a {
+  color: #4a3a1a;
+  background: rgba(255, 200, 80, 0.22);
+}
+
+.modo-fruto .menu-ritual a:hover {
+  background: rgba(255, 200, 80, 0.32);
+  color: #000;
+}
+
+/* Secções */
+.modo-fruto .ritual-section {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 200, 80, 0.25);
+}
+
+.modo-fruto .ritual-section-titulo {
+  color: #4a3a1a;
+}
+
+.modo-fruto .ritual-section-descricao {
+  color: #5a4a2a;
+}
+
+/* Sopro ritual */
+.modo-fruto .ritual-section:hover {
+  box-shadow: 0 0 22px rgba(255, 200, 80, 0.45);
+  background: rgba(255, 200, 80, 0.12);
+}
+
+/* Fio ritual */
+.modo-fruto .ritual-section::before {
+  background: rgba(255, 200, 80, 0.55);
+}
+
+/* Ícones */
+.modo-fruto .sec-icone {
+  filter: drop-shadow(0 0 8px rgba(255, 200, 80, 0.55));
+}
+
+/* Cartões */
+.modo-fruto .ritual-bloco {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(255, 200, 80, 0.28);
+  color: #4a3a1a;
+}
+
+/* Halo ritual */
+.modo-fruto .ritual-bloco::after {
+  background: radial-gradient(
+    circle at top left,
+    rgba(255, 200, 80, 0.28),
+    transparent 70%
+  );
+}
+
+/* Voz ritual */
+.modo-fruto .ritual-bloco:active {
+  box-shadow: 0 0 22px rgba(255, 200, 80, 0.55);
+}
+
+/* Coração ritual */
+.modo-fruto .curriculo-pagina::before {
+  background: rgba(255, 200, 80, 0.95);
+  opacity: 0.95;
+}
+
+/* Mobile — modo fruto */
+@media (max-width: 768px) {
+  .modo-fruto .menu-ritual a {
+    background: rgba(255, 200, 80, 0.32);
+  }
+
+  .modo-fruto .ritual-section {
+    background: rgba(255, 255, 255, 0.75);
+  }
+
+  .modo-fruto .ritual-bloco {
+    background: rgba(255, 255, 255, 0.85);
+  }
+}
+/* -----------------------------------------------------------
+   🌌 MODO AURORA — Ritual Theme
+----------------------------------------------------------- */
+
+.modo-aurora {
+  background: #e6f0ff; /* azul aurora suave */
+  color: #1f2a3d;
+}
+
+/* Textura ritual adaptada ao modo aurora */
+.modo-aurora::after {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(80, 120, 200, 0.06) 0px,
+    rgba(80, 120, 200, 0.06) 2px,
+    transparent 2px,
+    transparent 6px
+  );
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+}
+
+/* Título principal */
+.modo-aurora .curriculo-titulo {
+  color: #1f2a3d;
+  text-shadow: 0 0 12px rgba(80, 120, 200, 0.35);
+}
+
+/* Menu Ritual */
+.modo-aurora .menu-ritual a {
+  color: #1f2a3d;
+  background: rgba(80, 120, 200, 0.22);
+}
+
+.modo-aurora .menu-ritual a:hover {
+  background: rgba(80, 120, 200, 0.32);
+  color: #000;
+}
+
+/* Secções */
+.modo-aurora .ritual-section {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(80, 120, 200, 0.25);
+}
+
+.modo-aurora .ritual-section-titulo {
+  color: #1f2a3d;
+}
+
+.modo-aurora .ritual-section-descricao {
+  color: #2a3a4d;
+}
+
+/* Sopro ritual */
+.modo-aurora .ritual-section:hover {
+  box-shadow: 0 0 22px rgba(80, 120, 200, 0.45);
+  background: rgba(80, 120, 200, 0.12);
+}
+
+/* Fio ritual */
+.modo-aurora .ritual-section::before {
+  background: rgba(80, 120, 200, 0.55);
+}
+
+/* Ícones */
+.modo-aurora .sec-icone {
+  filter: drop-shadow(0 0 8px rgba(80, 120, 200, 0.55));
+}
+
+/* Cartões */
+.modo-aurora .ritual-bloco {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(80, 120, 200, 0.28);
+  color: #1f2a3d;
+}
+
+/* Halo ritual */
+.modo-aurora .ritual-bloco::after {
+  background: radial-gradient(
+    circle at top left,
+    rgba(80, 120, 200, 0.28),
+    transparent 70%
+  );
+}
+
+/* Voz ritual */
+.modo-aurora .ritual-bloco:active {
+  box-shadow: 0 0 22px rgba(80, 120, 200, 0.55);
+}
+
+/* Coração ritual */
+.modo-aurora .curriculo-pagina::before {
+  background: rgba(80, 120, 200, 0.95);
+  opacity: 0.95;
+}
+
+/* Mobile — modo aurora */
+@media (max-width: 768px) {
+  .modo-aurora .menu-ritual a {
+    background: rgba(80, 120, 200, 0.32);
+  }
+
+  .modo-aurora .ritual-section {
+    background: rgba(255, 255, 255, 0.75);
+  }
+
+  .modo-aurora .ritual-bloco {
+    background: rgba(255, 255, 255, 0.85);
+  }
+}
+/* Botões anterior / seguinte */
+.nav-secoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.nav-botao {
+  padding: 10px 16px;
+  background: rgba(225, 79, 161, 0.18);
+  border-radius: 12px;
+  text-decoration: none;
+  color: #333;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.nav-botao:hover {
+  background: rgba(225, 79, 161, 0.28);
+  transform: scale(1.05);
+}
+
+/* Secção ativa no menu */
+.menu-ritual a.ativo {
+  background: rgba(225, 79, 161, 0.35);
+  color: #fff;
+  border-radius: 10px;
+}

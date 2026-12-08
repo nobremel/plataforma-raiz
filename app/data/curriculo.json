@@ -1,0 +1,150 @@
+{
+  "id": "mundo-raiz",
+  "titulo": "Currículo Mundo Raiz",
+  "descricao": "Um território vivo de aprendizagem, ritual e criação.",
+  "secoes": [
+    {
+      "id": "raizes",
+      "nome": "Raízes",
+      "icone": "🌱",
+      "descricao": "Fundamentos, bases e intenções que sustentam o percurso.",
+      "ordem": 1,
+      "objetivos": [
+        {
+          "id": "intencao-ritual",
+          "titulo": "Intenção Ritual",
+          "texto": "Definir o propósito que orienta cada ciclo de aprendizagem.",
+          "ordem": 1,
+          "concluido": false
+        },
+        {
+          "id": "memoria-ancestral",
+          "titulo": "Memória Ancestral",
+          "texto": "Conectar práticas atuais com histórias, tradições e raízes culturais.",
+          "ordem": 2,
+          "concluido": false
+        }
+      ]
+    },
+    {
+      "id": "caule",
+      "nome": "Caule",
+      "icone": "🌿",
+      "descricao": "A estrutura que cresce, sustenta e orienta o percurso vivo.",
+      "ordem": 2,
+      "objetivos": [
+        {
+          "id": "eixo-aprendizagem",
+          "titulo": "Eixo de Aprendizagem",
+          "texto": "Definir o tronco central que guia todas as práticas e atividades.",
+          "ordem": 1,
+          "concluido": false
+        },
+        {
+          "id": "ritmo-crescimento",
+          "titulo": "Ritmo e Crescimento",
+          "texto": "Estabelecer o ritmo natural do percurso, respeitando ciclos e pausas.",
+          "ordem": 2,
+          "concluido": false
+        },
+        {
+          "id": "direcao-intencao",
+          "titulo": "Direção e Intenção",
+          "texto": "Orientar o caminho com clareza, propósito e alinhamento ritual.",
+          "ordem": 3,
+          "concluido": false
+        }
+      ]
+    },
+    {
+      "id": "folhas",
+      "nome": "Folhas",
+      "icone": "🍃",
+      "descricao": "A expansão viva das práticas, atividades e aprendizagens em movimento.",
+      "ordem": 3,
+      "objetivos": [
+        {
+          "id": "praticas-vivas",
+          "titulo": "Práticas Vivas",
+          "texto": "Atividades que se abrem como folhas ao sol, revelando novas camadas de aprendizagem.",
+          "ordem": 1,
+          "concluido": false
+        },
+        {
+          "id": "respiracao-percurso",
+          "titulo": "Respiração do Percurso",
+          "texto": "Momentos de pausa, reflexão e integração que permitem ao percurso respirar.",
+          "ordem": 2,
+          "concluido": false
+        },
+        {
+          "id": "atividades-conectadas",
+          "titulo": "Atividades Conectadas",
+          "texto": "Ações que se interligam como folhas num ramo, criando sentido e continuidade.",
+          "ordem": 3,
+          "concluido": false
+        }
+      ]
+    },
+    {
+      "id": "flores",
+      "nome": "Flores",
+      "icone": "🌸",
+      "descricao": "A expressão viva do percurso: criatividade, beleza e rituais que desabrocham.",
+      "ordem": 4,
+      "objetivos": [
+        {
+          "id": "expressao-criativa",
+          "titulo": "Expressão Criativa",
+          "texto": "Momentos onde a aprendizagem se transforma em arte, gesto e presença.",
+          "ordem": 1,
+          "concluido": false
+        },
+        {
+          "id": "rituais-beleza",
+          "titulo": "Rituais de Beleza",
+          "texto": "Práticas que trazem cor, estética e significado ao percurso vivo.",
+          "ordem": 2,
+          "concluido": false
+        },
+        {
+          "id": "momentos-brilho",
+          "titulo": "Momentos de Brilho",
+          "texto": "Instantes especiais que iluminam o caminho e revelam novas possibilidades.",
+          "ordem": 3,
+          "concluido": false
+        }
+      ]
+    },
+    {
+      "id": "frutos",
+      "nome": "Frutos",
+      "icone": "🍎",
+      "descricao": "Os resultados vivos do percurso: partilhas, realizações e celebrações.",
+      "ordem": 5,
+      "objetivos": [
+        {
+          "id": "realizacoes",
+          "titulo": "Realizações",
+          "texto": "Resultados concretos que emergem das práticas e do crescimento contínuo.",
+          "ordem": 1,
+          "concluido": false
+        },
+        {
+          "id": "partilhas",
+          "titulo": "Partilhas",
+          "texto": "Contribuições oferecidas à comunidade, como frutos maduros de aprendizagem.",
+          "ordem": 2,
+          "concluido": false
+        },
+        {
+          "id": "celebracoes",
+          "titulo": "Celebrações",
+          "texto": "Momentos de reconhecimento e alegria que honram o percurso realizado.",
+          "ordem": 3,
+          "concluido": false
+        }
+      ]
+    }
+  ]
+}

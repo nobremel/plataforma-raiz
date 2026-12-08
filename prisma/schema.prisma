@@ -1,0 +1,61 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Secao {
+  id          String          @id
+  nome        String
+  descricao   String?
+  objetivos   Objetivo[]
+  competencias Competencia[]   // 🍃 Folha
+  passos      ProjetoPasso[]   // 🌸 Flor
+}
+
+model Objetivo {
+  id         String    @id
+  nome       String
+  descricao  String?
+  atividades Json?
+  secaoId    String
+  concluido  Boolean   @default(false)
+  disciplina String?
+
+  secao      Secao     @relation(fields: [secaoId], references: [id])
+}
+
+model Competencia {
+  id        String   @id
+  nome      String
+  descricao String
+  concluido Boolean  @default(false)
+
+  secaoId   String
+  secao     Secao    @relation(fields: [secaoId], references: [id])
+}
+
+model ProjetoPasso {
+  id        String   @id
+  ordem     Int
+  titulo    String
+  descricao String
+  concluido Boolean  @default(false)
+
+  secaoId   String
+  secao     Secao    @relation(fields: [secaoId], references: [id])
+}
+
+model Fruto {
+  id         String   @id @default(uuid())
+  titulo     String
+  descricao  String?
+  categoria  String   // texto, video, imagem, desenho, descoberta, criacao, apresentacao, flor
+  origem     String   // caule, folha, flor
+  ficheiro   String?
+  thumbnail  String?
+  criadoEm   DateTime @default(now())
+}
