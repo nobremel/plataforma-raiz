@@ -4,7 +4,7 @@ export default function HomePage() {
   return (
     <main className="p-10 space-y-10">
       <section className="space-y-4">
-        <h1 className="text-4xl font-bold text-raiz">🌳 Mundo Raiz</h1>
+        <h1 className="text-4xl font-bold text-raiz">🏫 Escola Virtual </h1>
         <p className="text-lg text-raiz leading-relaxed">
           Uma árvore viva de aprendizagem para crianças do 1.º ciclo — onde cada
           ramo representa um caminho, cada folha uma descoberta, cada flor um
@@ -14,7 +14,7 @@ export default function HomePage() {
 
       <section className="space-y-6">
         <h2 className="text-2xl font-semibold text-raiz">
-          Árvore do Mundo Raiz
+          🌳 Árvore da Escola Virtual
         </h2>
 
         <ul className="space-y-4 text-lg">
@@ -61,7 +61,7 @@ export default function HomePage() {
           Como funciona
         </h2>
         <p className="text-raiz leading-relaxed">
-          O Mundo Raiz combina momentos de estudo autónomo, encontros síncronos,
+          A Escola Virtual combina momentos de estudo autónomo, encontros síncronos,
           projetos cooperativos e missões semanais. Cada criança avança ao seu
           ritmo, mas sempre ligada a uma comunidade de aprendizagem.
         </p>
