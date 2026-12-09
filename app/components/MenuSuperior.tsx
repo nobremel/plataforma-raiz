@@ -7,7 +7,7 @@ export default function MenuSuperior() {
   const pathname = usePathname();
 
   const links = [
-    { href: "/", label: "Mundo Raíz" },
+    { href: "/", label: "Escola Virtual" },
     { href: "/curriculo", label: "Currículo" },
     { href: "/painel", label: "Painel" },
     { href: "/mapa", label: "Mapa" },
