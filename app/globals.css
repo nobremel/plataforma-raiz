@@ -262,3 +262,8 @@ header, header * {
 .curriculo-link:active {
   transform: scale(0.97);
 }
+.logo-menu {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+}
