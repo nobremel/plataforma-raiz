@@ -58,7 +58,7 @@ export default function HomePage() {
 
       <section className="space-y-4">
         <h2 className="text-2xl font-semibold text-raiz">
-          Como funciona
+          🏫 Como funciona a Escola Virtual
         </h2>
         <p className="text-raiz leading-relaxed">
           A Escola Virtual combina momentos de estudo autónomo, encontros síncronos,
